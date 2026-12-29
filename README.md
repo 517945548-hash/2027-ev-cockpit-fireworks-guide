@@ -56,3 +56,16 @@
 ## 四、安全提示
 
 请在**车辆完全停稳并挂入 P 挡**状态下体验与拍摄，行车过程中请严格遵守交通法规，切勿操作或观看屏幕。
+
+---
+
+## 五、分车型独立图文设置手册
+
+- [理想汽车（L6 / L7 / L8 / L9 / MEGA） — 理想车机2027烟花！双屏15秒全屏教程](brands/lixiang-l6-l7-l8-l9-mega.md) · [官方车型专页](https://2027.techgou.com/cars/lixiang.html)
+- [特斯拉（Model 3 / Model Y / Cybertruck） — 特斯拉2027跨年烟花！15秒全屏攻略](brands/tesla-model-3-model-y.md) · [官方车型专页](https://2027.techgou.com/cars/tesla.html)
+- [问界 / 鸿蒙智行（问界 M9 / M7 / 尊界 S800） — 问界2027跨年烟花！鸿蒙座舱15秒开](brands/wenjie-m9-m7-harmonyos.md) · [官方车型专页](https://2027.techgou.com/cars/aito.html)
+- [比亚迪 / 仰望 / 方程豹（DiLink 车机） — 比亚迪2027跨年烟花！15秒全屏教程](brands/byd-yangwang-fangchengbao.md) · [官方车型专页](https://2027.techgou.com/cars/byd.html)
+- [蔚来汽车（ET5 / ET5T / ES6 / ES8） — 蔚来车机2027跨年烟花！氛围灯出片攻略](brands/nio-et5-es6-nomi.md) · [官方车型专页](https://2027.techgou.com/cars/nio.html)
+- [极氪汽车（极氪 001 / 007 / 7X） — 极氪车机2027跨年烟花！15秒全屏教程](brands/zeekr-001-007-7x.md) · [官方车型专页](https://2027.techgou.com/cars/zeekr.html)
+- [小鹏汽车（P7+ / MONA M03 / G6 / G9 / X9） — 小鹏天玑2027跨年烟花！15秒全屏攻略](brands/xpeng-p7-mona-m03.md) · [官方车型专页](https://2027.techgou.com/cars/xpeng.html)
+- [小米汽车（SU7 / SU7 Ultra / YU7 / YU7 GT） — 小米车机2027跨年烟花！SU7全屏教程](brands/xiaomi-su7-ultra-yu7.md) · [官方车型专页](https://2027.techgou.com/cars/xiaomi.html)
